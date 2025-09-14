@@ -1,0 +1,24 @@
+Drill report for opamp.kicad_pcb
+Created on 2025-06-30T11:52:00+0530
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'opamp-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (21 holes)
+    T2  0.600mm  0.0236"  (9 holes)
+
+    Total plated holes count 30
+
+
+Drill file 'opamp-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+    T1  2.100mm  0.0827"  (4 holes)
+
+    Total unplated holes count 4

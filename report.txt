@@ -1,0 +1,22 @@
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Cu.gtl'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Cu.gbl'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Paste.gtp'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Paste.gbp'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Silkscreen.gto'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Mask.gts'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Mask.gbs'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-Edge_Cuts.gm1'.
+Created Gerber job file 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-job.gbrjob'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Cu.gtl'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Cu.gbl'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Paste.gtp'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Paste.gbp'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Silkscreen.gto'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-F_Mask.gts'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-B_Mask.gbs'.
+Plotted to 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-Edge_Cuts.gm1'.
+Created Gerber job file 'C:\Users\shiva\OneDrive\Desktop\PCB SUBMISSION\op amp\opamp-job.gbrjob'.
+Info: Done.
+Info: Done.
